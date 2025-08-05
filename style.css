@@ -15,25 +15,59 @@ body {
     border-radius: 12px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     text-align: center;
-    width: 300px;
+    width: 340px;
 }
 
-/* Timer display */
-#time {
-    font-size: 3rem;
+/* Circle container */
+.circle-container {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+}
+
+.progress-ring__background {
+    fill: none;
+    stroke: #e5e7eb;
+    stroke-width: 12;
+}
+
+.progress-ring__progress {
+    fill: none;
+    stroke: #22c55e; /* Default green for Workout */
+    stroke-width: 12;
+    stroke-linecap: round;
+    transform: rotate(-90deg);
+    transform-origin: center;
+    stroke-dasharray: 565; /* 2πr (2 * π * 90) */
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 1s linear, stroke 0.5s ease;
+}
+
+.circle-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.circle-text #time {
+    font-size: 2.5rem;
     font-weight: 600;
-    margin: 20px 0;
+    margin: 5px 0;
     color: #1e293b;
 }
 
-#phase {
-    font-size: 1.5rem;
+.circle-text #phase {
+    font-size: 1.2rem;
     color: #64748b;
 }
 
+/* Buttons */
 button {
     font-family: 'Poppins', sans-serif;
-    padding: 8px 18px;
+    padding: 10px 20px;
     margin: 8px;
     border: none;
     border-radius: 8px;

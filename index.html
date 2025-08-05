@@ -10,14 +10,27 @@
 </head>
 
 <body>
-    <div class="timer-card">
+    <div class="timer-card">    
         <h1>Workout Timer</h1>
-        <h2 id="phase">Workout</h2>
-        <div id="time">00:30</div>
+
+        <!-- Circular Timer -->
+        <div class="circle-container">
+            <svg class="progress-ring" width="200" height="200">
+                <circle class="progress-ring__background" cx="100" cy="100" r="90" />
+                <circle class="progress-ring__progress" cx="100" cy="100" r="90" />
+            </svg>
+            <div class="circle-text">
+                <h2 id="phase">Workout</h2>
+                <div id="time">00:30</div>
+            </div>
+        </div>
+
+        <!-- Buttons -->
         <button id="start">Start</button>
         <button id="pause">Pause</button>
         <button id="reset">Reset</button>
     </div>
+
     <script src="app.js"></script>
 </body>
 
