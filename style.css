@@ -1,0 +1,77 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f4f6;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card styling */
+.timer-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+}
+
+/* Timer display */
+#time {
+    font-size: 3rem;
+    font-weight: 600;
+    margin: 20px 0;
+    color: #1e293b;
+}
+
+#phase {
+    font-size: 1.5rem;
+    color: #64748b;
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+    padding: 8px 18px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background-size: 200% 200%;
+}
+
+/* Start (Green Gradient) */
+#start {
+    background: linear-gradient(135deg, #16a34a, #22c55e, #4ade80);
+    color: white;
+}
+
+/* Pause (Yellow-Orange Gradient) */
+#pause {
+    background: linear-gradient(135deg, #f59e0b, #facc15, #fde047);
+    color: white;
+}
+
+/* Reset (Red Gradient) */
+#reset {
+    background: linear-gradient(135deg, #dc2626, #ef4444, #f87171);
+    color: white;
+}
+
+/* Hover Effect */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    opacity: 0.95;
+}
+
+/* Click (active) Effect */
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
